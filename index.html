@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cheddarness — Home</title>
+  <meta name="description" content="Creative work in music, photography, and visuals by Cheddar." />
+  <meta property="og:site_name" content="Cheddarness" />
+  <meta property="og:title" content="Cheddarness — Home" />
+  <meta property="og:description" content="Creative work in music, photography, and visuals by Cheddar." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.cheddarness.com/" />
+  <meta property="og:image" content="assets/hero-poster.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cheddarness — Home" />
+  <meta name="twitter:description" content="Creative work in music, photography, and visuals by Cheddar." />
+  <meta name="twitter:image" content="assets/hero-poster.png" />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preload" as="image" href="assets/hero-poster.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="site-brand">
+      <a href="index.html" class="brand-link" aria-label="Cheddarness home">
+        <img src="assets/logo.png" alt="Cheddarness logo" class="brand-logo" />
+      </a>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="nav-toggle-box">
+        <span class="nav-toggle-inner"></span>
+      </span>
+    </button>
+    <nav id="site-nav" class="site-nav" role="navigation">
+      <ul>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" aria-label="Video hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.png">
+      <source src="assets/hero.mp4" type="video/mp4" />
+      <!-- Fallback image if video not supported -->
+      <img src="assets/hero-poster.png" alt="Hero background" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title"><a href="photos.html">Cheddar</a></h1>
+    </div>
+  </section>
+  <main id="main" class="container" tabindex="-1">
+    <!-- Add any additional homepage content here if desired -->
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; <span id="year"></span> Cheddarness</p>
+  </footer>
+
+</body>
+</html>
